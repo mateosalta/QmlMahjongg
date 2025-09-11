@@ -6,8 +6,9 @@ import "GameLogic.js" as Logic
 ApplicationWindow {
     id: appWindow
     title: "Mahjongg"
-    width: root.width
-    height: root.height
+    width: units.gu(45)
+    height: units.gu(75)
+    property real margin: units.gu(2)
 
     //@bug Menu is not displayed? Why?
 
@@ -20,13 +21,6 @@ ApplicationWindow {
                 Logic.createBoard()
             
         }
-//        Button {
-//            id: test
-//            text: "Test"
-//            onClicked: {
-//                gameBoard.gameState=(gameBoard.gameState+1)%3
-//            }
-//        }
 
         Rectangle {
          Image {
@@ -73,8 +67,6 @@ ApplicationWindow {
             Layout.minimumHeight: gameBoard.implicitHeight
             Layout.fillWidth: true
             Layout.fillHeight: true
-            //implicitHeight: gameBoard.implicitHeight
-            //implicitWidth: gameBoard.implicitWidth
         }
 
 
